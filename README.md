@@ -343,21 +343,24 @@ Como está deprecated, podéis hardcodear los géneros disponibles:
 4. **Añadir Más Canciones**
    - Permitir ampliar la playlist existente
    - Mantener canciones actuales y añadir nuevas
-
-#### 🎯 Funcionalidades Opcionales
-
-1. **Drag & Drop Reordering** (Opcional)
+5. **Drag & Drop Reordering** 
    - Reordenar canciones arrastrando
-   - Usar librerías como `react-beautiful-dnd`
+   - Usar librerías 
 
-2. **Guardar en Spotify** (Opcional)
+6. **Guardar en Spotify** 
    - `POST /users/{user_id}/playlists`
    - `POST /playlists/{playlist_id}/tracks`
    - Sincronizar con cuenta de Spotify
 
-3. **Considerar Favoritos en Generación** (Opcional)
+#### 🎯 Funcionalidades Opcionales
+
+
+1. **Considerar Favoritos en Generación** (Opcional)
    - Usar canciones favoritas como seeds
    - Ponderación según preferencias guardadas
+
+2. **Testing**
+
 
 ---
 
@@ -498,14 +501,16 @@ if (!state || state !== savedState) {
 - Mínimo 3-4 widgets funcionales
 - Generación de playlist basada en widgets
 - Eliminar tracks de playlist
+
 - **Marcar tracks como favoritos (localStorage)**
 - Refrescar playlist
 - Añadir más canciones
+- Guardar playlist en Spotify
+- Drag & drop para reordenar
 - Diseño responsive
 
 **OPCIONALES** 🎯:
-- Guardar playlist en Spotify
-- Drag & drop para reordenar
+
 - Guardar preferencias de widgets
 - Historial de playlists
 - Preview de canciones (30s)
