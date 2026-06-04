@@ -182,6 +182,7 @@ Usuario → Login → Spotify OAuth → Callback → Token Exchange → Dashboar
 ```
 
 ### Código Proporcionado
+(El código proporcionado lo podéis copiar pero debéis enterderlo y ampliarlo).
 
 #### 1. API Route: `spotify/src/app/api/spotify-token/route.js`
 
