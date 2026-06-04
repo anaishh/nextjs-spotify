@@ -854,6 +854,8 @@ Implementar widgets en orden de dificultad:
 - [ ] Área central de playlist display
 - [ ] TrackCard component
 - [ ] Botones de gestión (remove, favorite, refresh)
+- [ ] Drag&drop
+
 
 **2.6 Funcionalidades Core**
 - [ ] Gestión de estado de widgets
@@ -862,6 +864,8 @@ Implementar widgets en orden de dificultad:
 - [ ] Eliminar tracks de playlist
 - [ ] Refrescar playlist
 - [ ] Añadir más canciones
+- [ ] Guardar playlist en DSpotify
+
 
 **2.7 Estilos**
 - [ ] Implementar diseño responsive
